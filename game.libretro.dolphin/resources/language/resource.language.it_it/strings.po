@@ -34,6 +34,10 @@ msgctxt "#30002"
 msgid "Configure CPU emulation, timing, and core system settings."
 msgstr "Configura l'emulazione della CPU, la temporizzazione e le impostazioni di base del sistema."
 
+msgctxt "#30003"
+msgid "Core > CPU Core"
+msgstr ""
+
 msgctxt "#30004"
 msgid "Select CPU emulation method - JIT provides best performance."
 msgstr "Seleziona il metodo di emulazione della CPU: il JIT offre le migliori prestazioni."
@@ -49,6 +53,10 @@ msgstr "JIT64 (consigliato)"
 msgctxt "#30007"
 msgid "Cached Interpreter (slower)"
 msgstr "Interprete con cache (più lento)"
+
+msgctxt "#30008"
+msgid "Core > CPU Clock Rate"
+msgstr ""
 
 msgctxt "#30009"
 msgid "Adjust emulated CPU speed."
@@ -114,6 +122,10 @@ msgctxt "#30024"
 msgid "300%"
 msgstr "300%"
 
+msgctxt "#30025"
+msgid "Core > Emulation Speed"
+msgstr ""
+
 msgctxt "#30026"
 msgid "Set speed limit for emulation."
 msgstr "Imposta il limite di velocità dell'emulazione."
@@ -125,6 +137,10 @@ msgstr "100% (velocità normale)"
 msgctxt "#30028"
 msgid "Unlimited"
 msgstr "Illimitato"
+
+msgctxt "#30029"
+msgid "Core > Dual Core Mode"
+msgstr ""
 
 msgctxt "#30030"
 msgid "Enable dual-core CPU emulation. Requires core RESTART."
@@ -138,37 +154,73 @@ msgctxt "#30032"
 msgid "Enabled"
 msgstr "Abilitato"
 
+msgctxt "#30033"
+msgid "Core > Load Whole Game Into Memory"
+msgstr ""
+
 msgctxt "#30034"
 msgid "Load Whole Game Into Memory. Requires core RESTART."
 msgstr "Carica l'intero gioco in memoria. Richiede il RIAVVIO del core."
+
+msgctxt "#30035"
+msgid "Core > Precision Frame Timing"
+msgstr ""
 
 msgctxt "#30036"
 msgid "Use busy-wait for more accurate frame timing."
 msgstr "Usa l'attesa attiva per una temporizzazione dei fotogrammi più accurata."
 
+msgctxt "#30037"
+msgid "Core > Fastmem"
+msgstr ""
+
 msgctxt "#30038"
 msgid "Enable fastmem optimization - which uses memory mapping for faster access."
 msgstr "Abilita l'ottimizzazione fastmem: usa la mappatura della memoria per un accesso più rapido."
+
+msgctxt "#30039"
+msgid "Core > Fastmem Arena"
+msgstr ""
 
 msgctxt "#30040"
 msgid "Enable fastmem arena - reserves 12 GiB of virtual memory for super fast access."
 msgstr "Abilita l'arena fastmem: riserva 12 GiB di memoria virtuale per un accesso velocissimo."
 
+msgctxt "#30041"
+msgid "Core > Accurate CPU cache"
+msgstr ""
+
 msgctxt "#30042"
 msgid "Enabled - fast, Disabled - guarantees correctness involving cache behaviour."
 msgstr "Abilitato: veloce. Disabilitato: garantisce la correttezza del comportamento della cache."
+
+msgctxt "#30043"
+msgid "Core > Internal Cheats"
+msgstr ""
 
 msgctxt "#30044"
 msgid "Enable built-in cheat codes. Restart core to take effect."
 msgstr "Abilita i codici trucco integrati. Riavvia il core perché abbiano effetto."
 
+msgctxt "#30045"
+msgid "Core > Skip GameCube BIOS"
+msgstr ""
+
 msgctxt "#30046"
 msgid "Skip the GameCube BIOS animation/menu and start the game directly."
 msgstr "Salta l'animazione/menu del BIOS del GameCube e avvia direttamente il gioco."
 
+msgctxt "#30047"
+msgid "Core > Disc Based Games Boot to Wii Menu"
+msgstr ""
+
 msgctxt "#30048"
 msgid "When a Wii System Menu is installed in the save location and the game is a disc based game, it will start the Wii Menu with the disc inserted in the drive instead of directly booting the game. Beware: The game region must match the Wii Menu region otherwise the game will not be recognized."
 msgstr "Quando un Wii System Menu è installato nella posizione dei salvataggi e il gioco è su disco, avvia il Wii Menu con il disco inserito nell'unità invece di avviare direttamente il gioco. Attenzione: la regione del gioco deve corrispondere a quella del Wii Menu, altrimenti il gioco non verrà riconosciuto."
+
+msgctxt "#30049"
+msgid "Core > System Language"
+msgstr ""
 
 msgctxt "#30050"
 msgid "Set system language."
@@ -214,17 +266,33 @@ msgctxt "#30060"
 msgid "Korean"
 msgstr "Coreano"
 
+msgctxt "#30061"
+msgid "Core > Speed Up Disc Transfer"
+msgstr ""
+
 msgctxt "#30062"
 msgid "Reduce loading times."
 msgstr "Riduce i tempi di caricamento."
+
+msgctxt "#30063"
+msgid "Core > Enable MMU"
+msgstr ""
 
 msgctxt "#30064"
 msgid "Enable emulation of the Memory Management Unit."
 msgstr "Abilita l'emulazione della Memory Management Unit."
 
+msgctxt "#30065"
+msgid "Core > Rush Frame Presentation"
+msgstr ""
+
 msgctxt "#30066"
 msgid "Enable rushing frame presentation for lower latency."
 msgstr "Abilita la presentazione accelerata dei fotogrammi per una latenza inferiore."
+
+msgctxt "#30067"
+msgid "Core > Smooth Early Presentation"
+msgstr ""
 
 msgctxt "#30068"
 msgid "Enable smoother early frame presentation timing."
@@ -238,6 +306,10 @@ msgctxt "#30070"
 msgid "Configure audio output and DSP emulation."
 msgstr "Configura l'uscita audio e l'emulazione DSP."
 
+msgctxt "#30071"
+msgid "Audio / DSP > DSP HLE"
+msgstr ""
+
 msgctxt "#30072"
 msgid "Choose DSP method - HLE is faster, LLE is more accurate."
 msgstr "Scegli il metodo DSP: HLE è più veloce, LLE è più accurato."
@@ -250,9 +322,17 @@ msgctxt "#30074"
 msgid "LLE (Accurate)"
 msgstr "LLE (accurato)"
 
+msgctxt "#30075"
+msgid "Audio / DSP > DSP JIT"
+msgstr ""
+
 msgctxt "#30076"
 msgid "Enable JIT for DSP LLE."
 msgstr "Abilita il JIT per il DSP LLE."
+
+msgctxt "#30077"
+msgid "Audio / DSP > Async Audio Callback"
+msgstr ""
 
 msgctxt "#30078"
 msgid "Use asynchronous audio callbacks."
@@ -278,9 +358,17 @@ msgctxt "#30083"
 msgid "Configure on-screen display and logging."
 msgstr "Configura la visualizzazione su schermo e la registrazione."
 
+msgctxt "#30084"
+msgid "Interface > On-Screen Display"
+msgstr ""
+
 msgctxt "#30085"
 msgid "Show OSD messages."
 msgstr "Mostra i messaggi OSD."
+
+msgctxt "#30086"
+msgid "Interface > Log Level"
+msgstr ""
 
 msgctxt "#30087"
 msgid "Set log verbosity."
@@ -302,45 +390,89 @@ msgctxt "#30091"
 msgid "Info"
 msgstr "Info"
 
+msgctxt "#30092"
+msgid "Interface > Logging > Boot"
+msgstr ""
+
 msgctxt "#30093"
 msgid "Enable Boot log messages."
 msgstr "Abilita i messaggi di log dell'avvio."
+
+msgctxt "#30094"
+msgid "Interface > Logging > Core"
+msgstr ""
 
 msgctxt "#30095"
 msgid "Enable Core log messages."
 msgstr "Abilita i messaggi di log del core."
 
+msgctxt "#30096"
+msgid "Interface > Logging > Video"
+msgstr ""
+
 msgctxt "#30097"
 msgid "Enable Video log messages."
 msgstr "Abilita i messaggi di log del video."
+
+msgctxt "#30098"
+msgid "Interface > Logging > Common"
+msgstr ""
 
 msgctxt "#30099"
 msgid "Enable Common log messages."
 msgstr "Abilita i messaggi di log comuni."
 
+msgctxt "#30100"
+msgid "Interface > Logging > Host GPU"
+msgstr ""
+
 msgctxt "#30101"
 msgid "Enable Host GPU log messages."
 msgstr "Abilita i messaggi di log della GPU host."
+
+msgctxt "#30102"
+msgid "Interface > Logging > MemMap"
+msgstr ""
 
 msgctxt "#30103"
 msgid "Enable MemMap log messages."
 msgstr "Abilita i messaggi di log MemMap."
 
+msgctxt "#30104"
+msgid "Interface > Logging > DSP Interface"
+msgstr ""
+
 msgctxt "#30105"
 msgid "Enable DSP Interface log messages."
 msgstr "Abilita i messaggi di log dell'interfaccia DSP."
+
+msgctxt "#30106"
+msgid "Interface > Logging > DSP HLE"
+msgstr ""
 
 msgctxt "#30107"
 msgid "Enable DSP HLE log messages."
 msgstr "Abilita i messaggi di log DSP HLE."
 
+msgctxt "#30108"
+msgid "Interface > Logging > DSP LLE"
+msgstr ""
+
 msgctxt "#30109"
 msgid "Enable DSP LLE log messages."
 msgstr "Abilita i messaggi di log DSP LLE."
 
+msgctxt "#30110"
+msgid "Interface > Logging > DSP MAIL"
+msgstr ""
+
 msgctxt "#30111"
 msgid "Enable DSP MAIL log messages."
 msgstr "Abilita i messaggi di log DSP MAIL."
+
+msgctxt "#30112"
+msgid "Interface > Enable debugging"
+msgstr ""
 
 msgctxt "#30113"
 msgid "Enable the debugger."
@@ -353,6 +485,10 @@ msgstr "Configurazione di sistema - GameCube"
 msgctxt "#30115"
 msgid "Configure Gamecube system settings."
 msgstr "Configura le impostazioni di sistema del Gamecube."
+
+msgctxt "#30116"
+msgid "System Configuration (GC) > SP1 Device"
+msgstr ""
 
 msgctxt "#30117"
 msgid "Select the device connected to the GameCube SP1 slot."
@@ -394,9 +530,17 @@ msgctxt "#30126"
 msgid "Baseboard"
 msgstr "Scheda madre"
 
+msgctxt "#30127"
+msgid "System Configuration (GC) > GameCube Microphone"
+msgstr ""
+
 msgctxt "#30128"
 msgid "Emulate the official GameCube microphone accessory. Restart core after changing this option."
 msgstr "Emula l'accessorio microfono ufficiale del GameCube. Riavvia il core dopo aver cambiato questa opzione."
+
+msgctxt "#30129"
+msgid "System Configuration (GC) > Microphone Button"
+msgstr ""
 
 msgctxt "#30130"
 msgid "Button to hold or press to activate the microphone input. Selecting OFF disables microphone activation."
@@ -458,17 +602,33 @@ msgctxt "#30144"
 msgid "Configure Wii system settings."
 msgstr "Configura le impostazioni di sistema del Wii."
 
+msgctxt "#30145"
+msgid "System Configuration > Widescreen (Wii)"
+msgstr ""
+
 msgctxt "#30146"
 msgid "Enable widescreen for Wii."
 msgstr "Abilita il widescreen per il Wii."
+
+msgctxt "#30147"
+msgid "System Configuration > Progressive Scan"
+msgstr ""
 
 msgctxt "#30148"
 msgid "Enable progressive scan."
 msgstr "Abilita la scansione progressiva."
 
+msgctxt "#30149"
+msgid "System Configuration > PAL60 Mode"
+msgstr ""
+
 msgctxt "#30150"
 msgid "Enable 60Hz for PAL games."
 msgstr "Abilita i 60Hz per i giochi PAL."
+
+msgctxt "#30151"
+msgid "System Configuration > Sensor Bar Position"
+msgstr ""
 
 msgctxt "#30152"
 msgid "Set Wiimote sensor bar position."
@@ -482,29 +642,57 @@ msgctxt "#30154"
 msgid "Top"
 msgstr "Alto"
 
+msgctxt "#30155"
+msgid "System Configuration > Controller Rumble"
+msgstr ""
+
 msgctxt "#30156"
 msgid "Enable rumble feedback."
 msgstr "Abilita il feedback della vibrazione."
+
+msgctxt "#30157"
+msgid "System Configuration > Wiimote Continuous Scanning"
+msgstr ""
 
 msgctxt "#30158"
 msgid "Continuously scan for Wiimotes."
 msgstr "Cerca continuamente i Wiimote."
 
+msgctxt "#30159"
+msgid "System Configuration > Alt GC Ports (Wii)"
+msgstr ""
+
 msgctxt "#30160"
 msgid "Use ports 5-8 for GameCube controllers in Wii mode."
 msgstr "Usa le porte 5-8 per i controller GameCube in modalità Wii."
+
+msgctxt "#30161"
+msgid "System Configuration > Bluetooth passthrough mode"
+msgstr ""
 
 msgctxt "#30162"
 msgid "Pass all traffic directly to the host's Bluetooth adapter. Press F12 to begin the sync process."
 msgstr "Passa tutto il traffico direttamente all'adattatore Bluetooth dell'host. Premi F12 per avviare la procedura di sincronizzazione."
 
+msgctxt "#30163"
+msgid "System Configuration > Wii Speak"
+msgstr ""
+
 msgctxt "#30164"
 msgid "Emulate the Wii Speak microphone. Restart when changing this option."
 msgstr "Emula il microfono Wii Speak. Riavvia quando cambi questa opzione."
 
+msgctxt "#30165"
+msgid "Audio > Devices > Wii Speak Muted"
+msgstr ""
+
 msgctxt "#30166"
 msgid "Mute or unmute the Wii Speak microphone."
 msgstr "Silenzia o riattiva il microfono Wii Speak."
+
+msgctxt "#30167"
+msgid "System Configuration > Logitech USB Microphone"
+msgstr ""
 
 msgctxt "#30168"
 msgid "Emulate the Logitech USB microphone. Restart when changing this option."
@@ -518,6 +706,10 @@ msgctxt "#30170"
 msgid "Configure rendering backend and quality settings."
 msgstr "Configura il backend di rendering e le impostazioni di qualità."
 
+msgctxt "#30171"
+msgid "Graphics > Settings > Graphics Backend"
+msgstr ""
+
 msgctxt "#30172"
 msgid "Select rendering backend."
 msgstr "Seleziona il backend di rendering."
@@ -526,9 +718,17 @@ msgctxt "#30173"
 msgid "Hardware"
 msgstr "Hardware"
 
+msgctxt "#30174"
+msgid "Graphics > Settings > Widescreen Hack"
+msgstr ""
+
 msgctxt "#30175"
 msgid "Force 16:9 rendering."
 msgstr "Forza il rendering 16:9."
+
+msgctxt "#30176"
+msgid "Graphics > Settings > Aspect Ratio"
+msgstr ""
 
 msgctxt "#30177"
 msgid "Control how the game's image is scaled."
@@ -562,9 +762,17 @@ msgctxt "#30184"
 msgid "Raw"
 msgstr "Grezzo"
 
+msgctxt "#30185"
+msgid "Graphics > Settings > Crop Overscan"
+msgstr ""
+
 msgctxt "#30186"
 msgid "Report standard TV output resolution to the frontend (NTSC: 480, PAL: 576). Recommended for CRT displays with SwitchRes."
 msgstr "Riporta al frontend la risoluzione di uscita TV standard (NTSC: 480, PAL: 576). Consigliato per i display CRT con SwitchRes."
+
+msgctxt "#30187"
+msgid "Graphics > Settings > Internal Resolution"
+msgstr ""
 
 msgctxt "#30188"
 msgid "Multiply native resolution."
@@ -618,6 +826,10 @@ msgctxt "#30200"
 msgid "12x Native (7680x6336) for 8K"
 msgstr "12x nativa (7680x6336) per 8K"
 
+msgctxt "#30201"
+msgid "Graphics > Settings > Shader Compilation"
+msgstr ""
+
 msgctxt "#30202"
 msgid "Control shader compilation."
 msgstr "Controlla la compilazione degli shader."
@@ -638,9 +850,17 @@ msgctxt "#30206"
 msgid "Async (UberShaders)"
 msgstr "Asincrono (UberShader)"
 
+msgctxt "#30207"
+msgid "Graphics > Settings > Wait for Shaders"
+msgstr ""
+
 msgctxt "#30208"
 msgid "Precompile shaders before starting."
 msgstr "Precompila gli shader prima dell'avvio."
+
+msgctxt "#30209"
+msgid "Graphics > Settings > Anti-Aliasing"
+msgstr ""
 
 msgctxt "#30210"
 msgid "Reduce jagged edges."
@@ -670,6 +890,10 @@ msgctxt "#30216"
 msgid "8x SSAA"
 msgstr "8x SSAA"
 
+msgctxt "#30217"
+msgid "Graphics > Settings > Texture Cache Accuracy"
+msgstr ""
+
 msgctxt "#30218"
 msgid "Texture cache safety level."
 msgstr "Livello di sicurezza della cache delle texture."
@@ -686,21 +910,41 @@ msgctxt "#30221"
 msgid "Safe"
 msgstr "Sicuro"
 
+msgctxt "#30222"
+msgid "Graphics > Settings > GPU Texture Decoding"
+msgstr ""
+
 msgctxt "#30223"
 msgid "Decode textures on GPU."
 msgstr "Decodifica le texture sulla GPU."
+
+msgctxt "#30224"
+msgid "Graphics > Settings > Pixel Lighting"
+msgstr ""
 
 msgctxt "#30225"
 msgid "Enable per-pixel lighting calculations instead of per-vertex."
 msgstr "Abilita i calcoli dell'illuminazione per pixel invece che per vertice."
 
+msgctxt "#30226"
+msgid "Graphics > Settings > Fast Depth Calculation"
+msgstr ""
+
 msgctxt "#30227"
 msgid "Use faster depth calculation."
 msgstr "Usa un calcolo della profondità più veloce."
 
+msgctxt "#30228"
+msgid "Graphics > Settings > Disable Fog"
+msgstr ""
+
 msgctxt "#30229"
 msgid "Disable fog rendering effects. May improve performance but reduces visual accuracy."
 msgstr "Disabilita gli effetti di rendering della nebbia. Può migliorare le prestazioni ma riduce l'accuratezza visiva."
+
+msgctxt "#30230"
+msgid "Graphics > Settings > Enable Mods"
+msgstr ""
 
 msgctxt "#30231"
 msgid "Loads graphic mods from User/Load/GraphicsMods."
@@ -713,6 +957,10 @@ msgstr "Grafica > Miglioramenti"
 msgctxt "#30233"
 msgid "Configure texture filtering and visual enhancements."
 msgstr "Configura il filtraggio delle texture e i miglioramenti visivi."
+
+msgctxt "#30234"
+msgid "Graphics > Enhancements > Texture Filtering"
+msgstr ""
 
 msgctxt "#30235"
 msgid "Override texture filtering."
@@ -729,6 +977,10 @@ msgstr "Nearest (nitido)"
 msgctxt "#30238"
 msgid "Linear (Smooth)"
 msgstr "Lineare (morbido)"
+
+msgctxt "#30239"
+msgid "Graphics > Enhancements > Anisotropic Filtering"
+msgstr ""
 
 msgctxt "#30240"
 msgid "Improve texture quality at angles."
@@ -754,13 +1006,25 @@ msgctxt "#30245"
 msgid "16x"
 msgstr "16x"
 
+msgctxt "#30246"
+msgid "Graphics > Enhancements > Load Custom Textures"
+msgstr ""
+
 msgctxt "#30247"
 msgid "Load high-res texture packs."
 msgstr "Carica i pacchetti di texture ad alta risoluzione."
 
+msgctxt "#30248"
+msgid "Graphics > Enhancements > Prefetch Custom Textures"
+msgstr ""
+
 msgctxt "#30249"
 msgid "Preload custom textures."
 msgstr "Precarica le texture personalizzate."
+
+msgctxt "#30250"
+msgid "Graphics > Enhancements > Output Resampling"
+msgstr ""
 
 msgctxt "#30251"
 msgid "Select the resampling filter used when scaling the final image."
@@ -790,17 +1054,33 @@ msgctxt "#30257"
 msgid "Area Sampling"
 msgstr "Campionamento d'area"
 
+msgctxt "#30258"
+msgid "Graphics > Enhancements > Force True Color"
+msgstr ""
+
 msgctxt "#30259"
 msgid "Disable dithering and force 24-bit color output instead of 18-bit."
 msgstr "Disabilita il dithering e forza l'uscita a colori a 24 bit invece che a 18 bit."
+
+msgctxt "#30260"
+msgid "Graphics > Enhancements > Disable Copy Filter"
+msgstr ""
 
 msgctxt "#30261"
 msgid "Disable the GameCube/Wii copy filter. Removes blur from some games but may reduce accuracy."
 msgstr "Disabilita il filtro di copia del GameCube/Wii. Rimuove la sfocatura da alcuni giochi ma può ridurre l'accuratezza."
 
+msgctxt "#30262"
+msgid "Graphics > Enhancements > HDR Output"
+msgstr ""
+
 msgctxt "#30263"
 msgid "Enable High Dynamic Range output when supported by the graphics backend and display."
 msgstr "Abilita l'uscita High Dynamic Range quando è supportata dal backend grafico e dal display."
+
+msgctxt "#30264"
+msgid "Graphics > Enhancements > Arbitrary Mipmap Detection"
+msgstr ""
 
 msgctxt "#30265"
 msgid "Enable detection of arbitrary mipmaps. Improves accuracy in some games but may reduce performance."
@@ -814,13 +1094,25 @@ msgctxt "#30267"
 msgid "Configure accuracy vs performance tradeoffs."
 msgstr "Configura i compromessi tra accuratezza e prestazioni."
 
+msgctxt "#30268"
+msgid "Graphics > Hacks > EFB Access from CPU"
+msgstr ""
+
 msgctxt "#30269"
 msgid "Allow CPU EFB access. Required for some games but slow."
 msgstr "Consente l'accesso della CPU all'EFB. Richiesto da alcuni giochi, ma lento."
 
+msgctxt "#30270"
+msgid "Graphics > Hacks > EFB Access Defer Invalidation"
+msgstr ""
+
 msgctxt "#30271"
 msgid "Defer EFB cache invalidation."
 msgstr "Rimanda l'invalidazione della cache EFB."
+
+msgctxt "#30272"
+msgid "Graphics > Hacks > EFB Access Tile Size"
+msgstr ""
 
 msgctxt "#30273"
 msgid "EFB access granularity."
@@ -850,57 +1142,113 @@ msgctxt "#30279"
 msgid "64 (default)"
 msgstr "64 (predefinito)"
 
+msgctxt "#30280"
+msgid "Graphics > Hacks > Bounding Box"
+msgstr ""
+
 msgctxt "#30281"
 msgid "Emulate bounding box hardware. Required for Paper Mario TTYD."
 msgstr "Emula l'hardware del bounding box. Richiesto da Paper Mario TTYD."
+
+msgctxt "#30282"
+msgid "Graphics > Hacks > Force Progressive"
+msgstr ""
 
 msgctxt "#30283"
 msgid "Force progressive scan."
 msgstr "Forza la scansione progressiva."
 
+msgctxt "#30284"
+msgid "Graphics > Hacks > Skip EFB Copy to RAM"
+msgstr ""
+
 msgctxt "#30285"
 msgid "Store EFB in texture memory."
 msgstr "Memorizza l'EFB nella memoria delle texture."
+
+msgctxt "#30286"
+msgid "Graphics > Hacks > Skip XFB Copy to RAM"
+msgstr ""
 
 msgctxt "#30287"
 msgid "Store XFB in texture memory."
 msgstr "Memorizza l'XFB nella memoria delle texture."
 
+msgctxt "#30288"
+msgid "Graphics > Hacks > Disable EFB to VRAM"
+msgstr ""
+
 msgctxt "#30289"
 msgid "Disable EFB VRAM copies."
 msgstr "Disabilita le copie EFB nella VRAM."
+
+msgctxt "#30290"
+msgid "Graphics > Hacks > Defer EFB Copies"
+msgstr ""
 
 msgctxt "#30291"
 msgid "Defer EFB copies until needed."
 msgstr "Rimanda le copie EFB fino a quando necessario."
 
+msgctxt "#30292"
+msgid "Graphics > Hacks > Immediate XFB"
+msgstr ""
+
 msgctxt "#30293"
 msgid "Display XFB immediately."
 msgstr "Mostra subito l'XFB."
+
+msgctxt "#30294"
+msgid "Graphics > Hacks > Skip Duplicate Frames"
+msgstr ""
 
 msgctxt "#30295"
 msgid "Don't present duplicate frames."
 msgstr "Non presenta fotogrammi duplicati."
 
+msgctxt "#30296"
+msgid "Graphics > Hacks > Early XFB Output"
+msgstr ""
+
 msgctxt "#30297"
 msgid "Output XFB early."
 msgstr "Emette l'XFB in anticipo."
+
+msgctxt "#30298"
+msgid "Graphics > Hacks > EFB Scaled Copy"
+msgstr ""
 
 msgctxt "#30299"
 msgid "Scale EFB copy by IR."
 msgstr "Scala la copia EFB in base all'IR."
 
+msgctxt "#30300"
+msgid "Graphics > Hacks > EFB Emulate Format Changes"
+msgstr ""
+
 msgctxt "#30301"
 msgid "Emulate EFB format changes (needed for some effects)."
 msgstr "Emula i cambi di formato EFB (necessario per alcuni effetti)."
+
+msgctxt "#30302"
+msgid "Graphics > Hacks > Vertex Rounding"
+msgstr ""
 
 msgctxt "#30303"
 msgid "Round vertex positions to avoid gaps."
 msgstr "Arrotonda le posizioni dei vertici per evitare buchi."
 
+msgctxt "#30304"
+msgid "Graphics > Hacks > VI Skip"
+msgstr ""
+
 msgctxt "#30305"
 msgid "Skip VI updates to improve performance."
 msgstr "Salta gli aggiornamenti VI per migliorare le prestazioni."
+
+msgctxt "#30306"
+msgid "Graphics > Hacks > Fast Texture Sampling"
+msgstr ""
 
 msgctxt "#30307"
 msgid "Use faster but less accurate texture sampling."
@@ -914,6 +1262,10 @@ msgctxt "#30309"
 msgid "Configure game specific settings."
 msgstr "Configura le impostazioni specifiche del gioco."
 
+msgctxt "#30310"
+msgid "Graphics > Game Specific > Performance Queries"
+msgstr ""
+
 msgctxt "#30311"
 msgid "Enable performance queries."
 msgstr "Abilita le query sulle prestazioni."
@@ -926,6 +1278,10 @@ msgctxt "#30313"
 msgid "Configure Wiimote infrared pointer, gyro and swing settings."
 msgstr "Configura il puntatore a infrarossi, il giroscopio e le impostazioni di swing del Wiimote."
 
+msgctxt "#30314"
+msgid "WiiMote Sideways > Toggle Button"
+msgstr ""
+
 msgctxt "#30315"
 msgid "Button used to toggle sideways mode. Can be disabled."
 msgstr "Pulsante usato per attivare/disattivare la modalità laterale. Può essere disabilitato."
@@ -934,9 +1290,17 @@ msgctxt "#30316"
 msgid "L3 (Default)"
 msgstr "L3 (predefinito)"
 
+msgctxt "#30317"
+msgid "WiiMote Upright > Toggle Button"
+msgstr ""
+
 msgctxt "#30318"
 msgid "Button used to toggle upright mode. Can be disabled."
 msgstr "Pulsante usato per attivare/disattivare la modalità verticale. Può essere disabilitato."
+
+msgctxt "#30319"
+msgid "Wiimote IR > Wiimote IR Mode"
+msgstr ""
 
 msgctxt "#30320"
 msgid "Control method for Wiimote pointer."
@@ -953,6 +1317,10 @@ msgstr "Lo stick destro controlla il puntatore (assoluto)"
 msgctxt "#30323"
 msgid "Mouse controls pointer"
 msgstr "Il mouse controlla il puntatore"
+
+msgctxt "#30324"
+msgid "Wiimote IR > Wiimote IR Vertical Offset"
+msgstr ""
 
 msgctxt "#30325"
 msgid "Adjust vertical center of Wiimote pointer."
@@ -1346,6 +1714,10 @@ msgctxt "#30422"
 msgid "9"
 msgstr "9"
 
+msgctxt "#30423"
+msgid "Wiimote IR > Wiimote IR Total Yaw"
+msgstr ""
+
 msgctxt "#30424"
 msgid "Horizontal field of view for Wiimote pointer."
 msgstr "Campo visivo orizzontale per il puntatore del Wiimote."
@@ -1558,9 +1930,17 @@ msgctxt "#30476"
 msgid "0"
 msgstr "0"
 
+msgctxt "#30477"
+msgid "Wiimote IR > Wiimote IR Total Pitch"
+msgstr ""
+
 msgctxt "#30478"
 msgid "Vertical field of view for Wiimote pointer."
 msgstr "Campo visivo verticale per il puntatore del Wiimote."
+
+msgctxt "#30479"
+msgid "Wiimote IR > Wiimote IR Deadzone"
+msgstr ""
 
 msgctxt "#30480"
 msgid "Amount of small IR‑cursor movement to ignore (0–50%)."
@@ -1570,6 +1950,10 @@ msgctxt "#30481"
 msgid "0% (No Deadzone)"
 msgstr "0% (nessuna zona morta)"
 
+msgctxt "#30482"
+msgid "WiiMote IR > Modifier Button"
+msgstr ""
+
 msgctxt "#30483"
 msgid "Button used as a modifier for IR control. With no modifier selected, IR is always active with right thumbstick."
 msgstr "Pulsante usato come modificatore per il controllo IR. Senza modificatore selezionato, l'IR è sempre attivo con lo stick destro."
@@ -1578,9 +1962,17 @@ msgctxt "#30484"
 msgid "None (Default)"
 msgstr "Nessuno (predefinito)"
 
+msgctxt "#30485"
+msgid "WiiMote Swing > Modifier Button"
+msgstr ""
+
 msgctxt "#30486"
 msgid "Button to hold while using right thumbstick to activate swing. OFF turns off swing. Selecting none will allow free use of right thumb stick to swing (It will automatically filter out L3)."
 msgstr "Pulsante da tenere premuto mentre si usa lo stick destro per attivare il colpo. OFF disattiva il colpo. Selezionando nessuno si potrà usare liberamente lo stick destro per colpire (L3 verrà filtrato automaticamente)."
+
+msgctxt "#30487"
+msgid "Wiimote Swing > Angle"
+msgstr ""
 
 msgctxt "#30488"
 msgid "Rotation applied at the extremities of a swing (1-180°)."
@@ -1622,6 +2014,10 @@ msgctxt "#30497"
 msgid "180"
 msgstr "180"
 
+msgctxt "#30498"
+msgid "Wiimote IR > Wiimote IR Passthrough"
+msgstr ""
+
 msgctxt "#30499"
 msgid "Take the Wiimote camera's view of the sensor bar straight from the frontend, instead of deriving it from a cursor position. The frontend supplies up to four IR objects on pointer indices 1-4; Wiimote IR Mode, Total Yaw, Total Pitch and Vertical Offset are all bypassed. For frontends that know the real geometry (a VR room, a tracked light gun) this is exact, and it carries roll and distance, which a cursor cannot. Leave off for a mouse or a gamepad."
 msgstr "Prende la vista della telecamera del Wiimote sulla sensor bar direttamente dal frontend, invece di ricavarla dalla posizione di un cursore. Il frontend fornisce fino a quattro oggetti IR sugli indici del puntatore 1-4; modalità IR del Wiimote, Imbardata totale, Beccheggio totale e offset verticale vengono tutti aggirati. Per i frontend che conoscono la geometria reale (una stanza VR, una pistola ottica tracciata) è esatto e porta rollio e distanza, che un cursore non può. Lasciala disattivata per un mouse o un gamepad."
@@ -1634,17 +2030,33 @@ msgctxt "#30501"
 msgid "Configure settings which are specific to the RetroArch core and do not exist in dolphin standlone."
 msgstr "Configura le impostazioni specifiche del core RetroArch che non esistono in Dolphin standalone."
 
+msgctxt "#30502"
+msgid "RetroArch Core > Automatically Import Cheats into RetroArch"
+msgstr ""
+
 msgctxt "#30503"
 msgid "Import dolphin ini files into RetroArch. Restart core to take effect."
 msgstr "Importa i file ini di dolphin in RetroArch. Riavvia il core perché abbia effetto."
+
+msgctxt "#30504"
+msgid "RetroArch core > Load & Prevent Save Settings"
+msgstr ""
 
 msgctxt "#30505"
 msgid "Choose whether to load core settings from GCPad.ini/WiimoteNew.ini and also prevent saving to them. Core options may no longer be reflected correctly in RetroArch interface. Editing ini files incorrectly will likely crash the emulator."
 msgstr "Scegli se caricare le impostazioni del core da GCPad.ini/WiimoteNew.ini e impedire anche il salvataggio al loro interno. Le opzioni del core potrebbero non essere più riflesse correttamente nell'interfaccia di RetroArch. Modificare in modo errato i file ini probabilmente causerà il crash dell'emulatore."
 
+msgctxt "#30506"
+msgid "RetroArch core > Enable Virtual File System (VFS)"
+msgstr ""
+
 msgctxt "#30507"
 msgid "Enable VFS for SAF/SMB etc. Requires core RESTART. This feature is NEW and EXPERIMENTAL. Backup your saves regularly."
 msgstr "Abilita il VFS per SAF/SMB ecc. Richiede il RIAVVIO del core. Questa funzione è NUOVA e SPERIMENTALE. Esegui regolarmente il backup dei tuoi salvataggi."
+
+msgctxt "#30508"
+msgid "RetroArch core > Enable Default Mouse Bindings"
+msgstr ""
 
 msgctxt "#30509"
 msgid "Enable default Mouse Bindings, disable for more control on bindings."
@@ -1658,25 +2070,49 @@ msgctxt "#30511"
 msgid "Configure DSU client for DualShock motion data."
 msgstr "Configura il client DSU per i dati di movimento del DualShock."
 
+msgctxt "#30512"
+msgid "Wiimote (DSU) > Enable DSU Client"
+msgstr ""
+
 msgctxt "#30513"
 msgid "Enable DSU client for DualShock motion data. Restart core to take effect."
 msgstr "Abilita il client DSU per i dati di movimento del DualShock. Riavvia il core perché abbia effetto."
+
+msgctxt "#30514"
+msgid "Wiimote (DSU) > Server IP Octet 1"
+msgstr ""
 
 msgctxt "#30515"
 msgid "First octet of DSU server IP. e.g. for 192.168.1.10 set this to 192."
 msgstr "Primo ottetto dell'IP del server DSU. Ad es. per 192.168.1.10 imposta 192."
 
+msgctxt "#30516"
+msgid "Wiimote (DSU) > Server IP Octet 2"
+msgstr ""
+
 msgctxt "#30517"
 msgid "Second octet of DSU server IP. e.g. for 192.168.1.10 set this to 168."
 msgstr "Secondo ottetto dell'IP del server DSU. Ad es. per 192.168.1.10 imposta 168."
+
+msgctxt "#30518"
+msgid "Wiimote (DSU) > Server IP Octet 3"
+msgstr ""
 
 msgctxt "#30519"
 msgid "Third octet of DSU server IP. e.g. for 192.168.1.10 set this to 1."
 msgstr "Terzo ottetto dell'IP del server DSU. Ad es. per 192.168.1.10 imposta 1."
 
+msgctxt "#30520"
+msgid "Wiimote (DSU) > Server IP Octet 4"
+msgstr ""
+
 msgctxt "#30521"
 msgid "Fourth octet of DSU server IP. e.g. for 192.168.1.10 set this to 10."
 msgstr "Quarto ottetto dell'IP del server DSU. Ad es. per 192.168.1.10 imposta 10."
+
+msgctxt "#30522"
+msgid "Wiimote (DSU) > Server Port"
+msgstr ""
 
 msgctxt "#30523"
 msgid "UDP port of DSU server. Default is 26760."
@@ -1706,6 +2142,10 @@ msgctxt "#30529"
 msgid "26765"
 msgstr "26765"
 
+msgctxt "#30530"
+msgid "Graphics > Settings > VR Mode"
+msgstr ""
+
 msgctxt "#30531"
 msgid "'Stereoscopic' shows the game on a virtual screen in 3D. 'Immersive' also turns the game camera with your head. Expect odd things in immersive mode. Requires a frontend with VR support."
 msgstr "'Stereoscopico' mostra il gioco su uno schermo virtuale in 3D. 'Immersivo' fa ruotare anche la camera del gioco con la testa. In modalità immersiva aspettati comportamenti strani. Richiede un frontend con supporto VR."
@@ -1717,6 +2157,10 @@ msgstr "Stereoscopico"
 msgctxt "#30533"
 msgid "Immersive (Free Look)"
 msgstr "Immersivo (visuale libera)"
+
+msgctxt "#30534"
+msgid "WiiMote > Device"
+msgstr ""
 
 msgctxt "#30535"
 msgid "Device to use on every Wii port, in place of the one set for that port. Real WiiMote plays with Wiimotes connected to this device, for example through a DolphinBar, and scans for them continuously."
@@ -1773,6 +2217,14 @@ msgstr "WiiMote reale"
 msgctxt "#30548"
 msgid "GameCube Controller"
 msgstr "Controller GameCube"
+
+msgctxt "#30549"
+msgid "Interface > Logging > Popups"
+msgstr ""
+
+msgctxt "#30550"
+msgid "Enable Popup log messages."
+msgstr ""
 
 msgctxt "#30551"
 msgid "CPU Core"
@@ -2233,6 +2685,14 @@ msgstr "Ottetto 4 dell'IP del server"
 msgctxt "#30665"
 msgid "Server Port"
 msgstr "Porta del server"
+
+msgctxt "#30666"
+msgid "Ignore Per-Game Hack Settings"
+msgstr ""
+
+msgctxt "#30667"
+msgid "Keep the EFB Access, EFB to Texture and VI Skip choices above even when a game's INI asks otherwise. Faster on weak hardware, but effects that depend on them can break (e.g. Wind Waker's Picto Box and sun glare)."
+msgstr ""
 
 #~ msgctxt "#30002"
 #~ msgid "Internal Resolution"
