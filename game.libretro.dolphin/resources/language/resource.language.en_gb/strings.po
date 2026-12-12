@@ -2685,3 +2685,11 @@ msgstr ""
 msgctxt "#30665"
 msgid "Server Port"
 msgstr ""
+
+msgctxt "#30666"
+msgid "Ignore Per-Game Hack Settings"
+msgstr ""
+
+msgctxt "#30667"
+msgid "Keep the EFB Access, EFB to Texture and VI Skip choices above even when a game's INI asks otherwise. Faster on weak hardware, but effects that depend on them can break (e.g. Wind Waker's Picto Box and sun glare)."
+msgstr ""

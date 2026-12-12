@@ -1,1 +1,1 @@
-dolphin https://github.com/libretro/dolphin/archive/0863ee3700978e826b0d95b72d4742e537a7325b.tar.gz
+dolphin https://github.com/libretro/dolphin/archive/66244e60306b33616efd2026ed7f4a8ca9704d46.tar.gz

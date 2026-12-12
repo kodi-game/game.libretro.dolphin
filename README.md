@@ -6,7 +6,7 @@ Dolphin is an emulator for two recent Nintendo video game consoles: the GameCube
 
 ### License
 
-GPLv2+
+GPL-2.0-or-later
 
 ### Icon
 

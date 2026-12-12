@@ -1078,6 +1078,17 @@
 					</constraints>
 					<control type="list" format="string" />
 				</setting>
+				<setting id="dolphin_override_game_hacks" type="string" label="30666" help="30667">
+					<level>0</level>
+					<default>disabled</default>
+					<constraints>
+						<options>
+							<option label="13106">disabled</option>
+							<option label="305">enabled</option>
+						</options>
+					</constraints>
+					<control type="list" format="string" />
+				</setting>
 				<setting id="dolphin_fast_texture_sampling" type="string" label="30640" help="30307">
 					<level>0</level>
 					<default>enabled</default>
