@@ -26,6 +26,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">Nintendo - GameCube / Wii (Dolphin)</summary>
 		<summary lang="cs_CZ">Nintendo - GameCube / Wii (Dolphin)</summary>
 		<summary lang="da_DK">Nintendo - GameCube / Wii (Dolphin)</summary>
 		<summary lang="en_GB">Nintendo - GameCube / Wii (Dolphin)</summary>
@@ -36,6 +37,7 @@
 		<summary lang="ru_RU">Nintendo — GameCube / Wii (Dolphin)</summary>
 		<summary lang="sv_SE">Nintendo - GameCube / Wii (Dolphin)</summary>
 		<summary lang="zh_CN">任天堂 - GameCube / Wii (Dolphin)</summary>
+		<description lang="ca_ES">Dolphin és un emulador de dues consoles recents de Nintendo: la GameCube i la Wii.</description>
 		<description lang="cs_CZ">Dolphin je emulátor dvou novějších herních konzolí od společnosti Nintendo: GameCube a Wii.</description>
 		<description lang="da_DK">Dolphin er en emulator til to nyere Nintendo-videospilkonsoller: GameCube og Wii.</description>
 		<description lang="de_DE">Dolphin ist ein Emulator für zwei aktuelle Nintendo-Spielkonsolen: den GameCube und die Wii.</description>
